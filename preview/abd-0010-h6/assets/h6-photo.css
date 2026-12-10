@@ -1,0 +1,44 @@
+/* ABD-0010 isolated preview — Commons photo block */
+.article-photo {
+	margin: 1.9em 0 2.1em;
+}
+
+.article-photo img {
+	width: 100%;
+	height: auto;
+	display: block;
+	background: #ece8de;
+}
+
+.article-photo figcaption {
+	font-family: var(--sans);
+	font-size: 13px;
+	line-height: 1.55;
+	color: var(--muted);
+	margin-top: 8px;
+}
+
+.article-photo .photo-caption {
+	display: block;
+	color: #344052;
+}
+
+.article-photo .photo-credit {
+	display: block;
+	margin-top: 3px;
+	font-size: 12px;
+	color: #6e7887;
+}
+
+.article-photo .photo-credit a {
+	color: #9a5d0c;
+	text-decoration: underline;
+	text-decoration-color: rgba(232, 163, 61, 0.55);
+	text-underline-offset: 2px;
+	word-break: normal;
+}
+
+.article-photo .photo-credit a:hover {
+	color: var(--accent-2);
+	text-decoration-color: var(--accent-2);
+}

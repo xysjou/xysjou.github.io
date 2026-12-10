@@ -1,0 +1,3 @@
+cacb13056b021d14c1f3069a748d43692f26271c71d751c4ae29794e319d2a6a  haval-h6-iii-facelift-001-1600.jpg
+df07eefb488c3dffeb6cbaaa730a0014c386b8a4c49ac58f1ae2c1bc23d4d9cf  haval-h6-iii-facelift-001-960.jpg
+fca1305972f10f7a460b46bef46a6dcb8e27fc7bd1f0c66e5c3aa2a5d449b695  ASSET_SOURCE.md
