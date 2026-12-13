@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>ABD-ICE Review Index · 2026-12-13 · REVIEW ONLY</title>
+<style>
+:root { --ink:#101826; --muted:#5b6573; --line:#dde2e8; --paper:#f5f3ee; --card:#fff; --accent:#b45309; --red:#8a2721; --redbg:#fdeceb; --ok:#166534; --okbg:#e7f3ec; --hold:#7c2d12; --holdbg:#fef3e2; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.55; }
+.wrap { max-width:1080px; margin-inline:auto; padding:28px 20px 64px; }
+.banner { background:var(--redbg); border:1px solid #f3c2bf; border-left:5px solid var(--red); border-radius:14px; padding:20px 22px; }
+.banner h1 { margin:0 0 6px; font-size:22px; letter-spacing:.02em; }
+.banner .sub { color:var(--muted); font-size:14px; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.chip { font-size:12px; font-family:ui-monospace,Menlo,Consolas,monospace; padding:4px 10px; border-radius:999px; border:1px solid var(--line); background:#fff; }
+.chip.warn { color:var(--red); border-color:#f3c2bf; background:#fff; }
+.meta-top { display:flex; flex-wrap:wrap; gap:16px; margin-top:14px; font-size:13px; color:var(--muted); }
+.cards { display:grid; gap:22px; margin-top:26px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; box-shadow:0 6px 18px rgba(16,24,38,.06); }
+.card-head { display:flex; justify-content:space-between; gap:14px; align-items:flex-start; flex-wrap:wrap; }
+.tid { font-size:17px; font-weight:700; }
+.meta-line { color:var(--muted); font-size:13px; margin-top:2px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px 22px; margin:18px 0; }
+.grid dt { font-size:12px; color:var(--muted); margin-bottom:2px; }
+.grid dd { margin:0; font-size:14px; }
+.mono { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:12px; }
+.muted { color:var(--muted); }
+.badge { display:inline-block; font-size:11px; font-family:ui-monospace,Menlo,Consolas,monospace; padding:3px 9px; border-radius:999px; white-space:nowrap; }
+.badge-ok { color:var(--ok); background:var(--okbg); }
+.badge-block { color:var(--red); background:var(--redbg); }
+.badge-hold { color:var(--hold); background:var(--holdbg); }
+.badge-elig { color:var(--hold); background:var(--holdbg); }
+.blockers { margin:6px 0 14px; }
+.blockers-title { font-size:12px; color:var(--muted); margin-bottom:6px; }
+.blockers ul { margin:0; padding-left:18px; }
+.blockers li { font-size:13px; margin:3px 0; }
+.lang-list { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+.lang-link,.lang-row { width:100%; text-align:left; background:#fff; border:1px solid var(--line); border-radius:12px; padding:11px 13px; cursor:pointer; display:flex; flex-direction:column; gap:2px; font:inherit; }
+.lang-link:hover,.lang-row:hover { border-color:var(--accent); }
+.lang-native { font-weight:600; font-size:14px; }
+.lang-en { color:var(--muted); font-size:12px; }
+.lang-row .badge { margin-top:6px; align-self:flex-start; }
+/* modal */
+.overlay { position:fixed; inset:0; background:rgba(16,24,38,.55); display:none; align-items:center; justify-content:center; padding:20px; z-index:50; }
+.overlay.open { display:flex; }
+.dialog { background:#fff; border-radius:16px; width:min(960px,100%); height:min(82vh,100%); display:flex; flex-direction:column; overflow:hidden; }
+.dialog.info { height:auto; max-height:70vh; }
+.dialog-bar { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:12px 16px; border-bottom:1px solid var(--line); }
+.dialog-title { font-size:15px; font-weight:600; }
+.dialog-note { font-size:12px; color:var(--red); margin-top:2px; }
+.dialog-close { border:1px solid var(--line); background:#fff; border-radius:10px; width:34px; height:34px; cursor:pointer; font-size:16px; }
+.dialog-body { flex:1; padding:18px; overflow:auto; }
+.dialog-body iframe { width:100%; height:100%; border:0; border-radius:10px; background:#f5f3ee; }
+.dialog-body .info-p { font-size:14px; margin:0 0 10px; }
+.dialog-body .info-ul { margin:6px 0 0; padding-left:18px; }
+@media (max-width:560px) {
+  .wrap { padding:18px 12px 48px; }
+  .card { padding:16px; }
+  .lang-list { grid-template-columns:1fr; }
+  .dialog { height:88vh; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner">
+    <h1>REVIEW ONLY / NOT PUBLISHED</h1>
+    <div class="sub">本页为隔离预览层审核索引，与正式索引清单、WordPress 候选包完全分离；不并入生产包，不被站点根索引链接。</div>
+    <div class="chips">
+      <span class="chip warn">HUMAN_REVIEW_PENDING</span>
+      <span class="chip warn">INDEX_APPROVAL_PENDING</span>
+      <span class="chip warn">PRODUCTION_HOLD</span>
+      <span class="chip warn">PRODUCTION_RELEASE_NOT_AUTHORIZED</span>
+    </div>
+    <div class="meta-top">
+      <span>生成日期：2026-12-13</span>
+      <span>批次：R20-K3-MASTER-001-ADDENDUM-ICE</span>
+      <span>范围：ABD-0010 / ABD-0012 / ABD-0011</span>
+    </div>
+  </div>
+  <div class="cards">
+    
+<article class="card" data-tid="ABD-0010">
+  <header class="card-head">
+    <div>
+      <div class="tid">ABD-0010 · Haval H6 2.0T Petrol · 2026</div>
+      <div class="meta-line">Saudi Arabia (KSA) · PR #33</div>
+    </div>
+    <span class="badge badge-ok">PREVIEW_AVAILABLE</span>
+  </header>
+  <dl class="grid">
+    <div><dt>正文完成度</dt><dd><strong>12/12</strong> · 12 语正文已完成</dd></div>
+    <div><dt>固定提交</dt><dd class="mono">lock fedb41840756fa1e27574e476af41f0afb055e45<br/>head 7bf535fa</dd></div>
+    <div><dt>AI review status</dt><dd>PASS_WITH_FINDINGS <span class="muted">(P0=0 · P1=0 · P2=5)</span></dd></div>
+    <div><dt>native-language review</dt><dd>11 语 PENDING</dd></div>
+    <div><dt>packaging eligibility</dt><dd><span class="badge badge-elig">NOT_ELIGIBLE</span></dd></div>
+    <div><dt>证据目录（私有仓）</dt><dd class="mono">xysjou/autobridge-drive-ops · docs/r20-k3-20261213-ice/{a1,a2,a3,a4,ledger}</dd></div>
+  </dl>
+  <div class="blockers">
+    <div class="blockers-title">阻断项</div>
+    <ul><li>native-language review 11 语尚未签核</li>
+<li>正式 registry 尚未登记</li>
+<li>23 张官方图 BLOCKED，无可用授权图</li>
+<li>正式 URL 与 sitemap 尚未授权</li></ul>
+  </div>
+  <div class="lang-block">
+    <div class="blockers-title">语言页清单（12）</div>
+    <ul class="lang-list"><li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/en/index.html" data-title="ABD-0010 · English"><span class="lang-native">English</span><span class="lang-en">English · en</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/ar/index.html" data-title="ABD-0010 · العربية"><span class="lang-native">العربية</span><span class="lang-en">Arabic · ar</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/de/index.html" data-title="ABD-0010 · Deutsch"><span class="lang-native">Deutsch</span><span class="lang-en">German · de</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/es/index.html" data-title="ABD-0010 · Español"><span class="lang-native">Español</span><span class="lang-en">Spanish · es</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/fr/index.html" data-title="ABD-0010 · Français"><span class="lang-native">Français</span><span class="lang-en">French · fr</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/id/index.html" data-title="ABD-0010 · Bahasa Indonesia"><span class="lang-native">Bahasa Indonesia</span><span class="lang-en">Indonesian · id</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/ja/index.html" data-title="ABD-0010 · 日本語"><span class="lang-native">日本語</span><span class="lang-en">Japanese · ja</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/ko/index.html" data-title="ABD-0010 · 한국어"><span class="lang-native">한국어</span><span class="lang-en">Korean · ko</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/pt-br/index.html" data-title="ABD-0010 · Português"><span class="lang-native">Português</span><span class="lang-en">Portuguese · pt-br</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/th/index.html" data-title="ABD-0010 · ไทย"><span class="lang-native">ไทย</span><span class="lang-en">Thai · th</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/vi/index.html" data-title="ABD-0010 · Tiếng Việt"><span class="lang-native">Tiếng Việt</span><span class="lang-en">Vietnamese · vi</span></button></li>
+<li><button type="button" class="lang-link" data-mode="preview" data-url="https://xysjou.github.io/preview/abd-0010-h6-k3/zh-cn/index.html" data-title="ABD-0010 · 简体中文"><span class="lang-native">简体中文</span><span class="lang-en">Chinese (Simpl.) · zh-cn</span></button></li></ul>
+  </div>
+</article>
+
+<article class="card" data-tid="ABD-0012">
+  <header class="card-head">
+    <div>
+      <div class="tid">ABD-0012 · Changan CS75 Plus 2.0T Petrol</div>
+      <div class="meta-line">Russia (RU) · PR #35</div>
+    </div>
+    <span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span>
+  </header>
+  <dl class="grid">
+    <div><dt>正文完成度</dt><dd><strong>12/12</strong> · 正文已存在；预览被授权阻断</dd></div>
+    <div><dt>固定提交</dt><dd class="mono">lock 86d5a945357a9e17b19285d3f01b7161f743624e<br/>head 86d5a945</dd></div>
+    <div><dt>AI review status</dt><dd>PASS_WITH_FINDINGS <span class="muted">(P0=0 · P1=0 · P2=8（三项 P1 已 RESOLVED）)</span></dd></div>
+    <div><dt>native-language review</dt><dd>11 语 PENDING_ASSIGNMENT</dd></div>
+    <div><dt>packaging eligibility</dt><dd><span class="badge badge-elig">NOT_ELIGIBLE</span></dd></div>
+    <div><dt>证据目录（私有仓）</dt><dd class="mono">xysjou/autobridge-drive-ops · docs/r20-k3-20261213-ice/{a1,a2,a3,a4,ledger}</dd></div>
+  </dl>
+  <div class="blockers">
+    <div class="blockers-title">阻断项</div>
+    <ul><li>native-language review 11 语尚未派发签核</li>
+<li>A4 预览 6 项授权尚未取得（见授权清单）</li>
+<li>图片 0 可用，无授权图</li>
+<li>价格时效与 S-03 快照存在缺口</li></ul>
+  </div>
+  <div class="lang-block">
+    <div class="blockers-title">语言页清单（12）</div>
+    <ul class="lang-list"><li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · English" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">English</span><span class="lang-en">English · en</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · العربية" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">العربية</span><span class="lang-en">Arabic · ar</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · Deutsch" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">Deutsch</span><span class="lang-en">German · de</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · Español" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">Español</span><span class="lang-en">Spanish · es</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · Français" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">Français</span><span class="lang-en">French · fr</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · Bahasa Indonesia" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">Bahasa Indonesia</span><span class="lang-en">Indonesian · id</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · 日本語" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">日本語</span><span class="lang-en">Japanese · ja</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · 한국어" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">한국어</span><span class="lang-en">Korean · ko</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · Português" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">Português</span><span class="lang-en">Portuguese · pt-br</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · ไทย" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">ไทย</span><span class="lang-en">Thai · th</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · Tiếng Việt" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">Tiếng Việt</span><span class="lang-en">Vietnamese · vi</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li>
+<li><button type="button" class="lang-row blocked" data-mode="info" data-title="ABD-0012 · 简体中文" data-block="PREVIEW_BLOCKED_AUTHORIZATION"><span class="lang-native">简体中文</span><span class="lang-en">Chinese (Simpl.) · zh-cn</span><span class="badge badge-block">PREVIEW_BLOCKED_AUTHORIZATION</span></button></li></ul>
+  </div>
+</article>
+
+<article class="card" data-tid="ABD-0011">
+  <header class="card-head">
+    <div>
+      <div class="tid">ABD-0011 · Chery Tiggo 9 2.0T Petrol</div>
+      <div class="meta-line">United Arab Emirates (UAE) · PR #34</div>
+    </div>
+    <span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span>
+  </header>
+  <dl class="grid">
+    <div><dt>正文完成度</dt><dd><strong>0/12</strong> · HOLD_SOURCE · 无正文</dd></div>
+    <div><dt>固定提交</dt><dd class="mono">lock —<br/>head 41cf226a</dd></div>
+    <div><dt>AI review status</dt><dd>HOLD_SOURCE <span class="muted">(P1=2)</span></dd></div>
+    <div><dt>native-language review</dt><dd>不适用</dd></div>
+    <div><dt>packaging eligibility</dt><dd><span class="badge badge-elig">NOT_ELIGIBLE</span></dd></div>
+    <div><dt>证据目录（私有仓）</dt><dd class="mono">xysjou/autobridge-drive-ops · docs/r20-k3-20261213-ice/{a1,a2,a3,a4,ledger}</dd></div>
+  </dl>
+  <div class="blockers">
+    <div class="blockers-title">阻断项</div>
+    <ul><li>四项核心事实尚未解开（年款/配置/变速箱/轴距等冲突待补证）</li>
+<li>12 语正文尚未开工</li></ul>
+  </div>
+  <div class="lang-block">
+    <div class="blockers-title">语言页清单（12）</div>
+    <ul class="lang-list"><li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · English" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">English</span><span class="lang-en">English · en</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · العربية" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">العربية</span><span class="lang-en">Arabic · ar</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · Deutsch" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">Deutsch</span><span class="lang-en">German · de</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · Español" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">Español</span><span class="lang-en">Spanish · es</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · Français" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">Français</span><span class="lang-en">French · fr</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · Bahasa Indonesia" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">Bahasa Indonesia</span><span class="lang-en">Indonesian · id</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · 日本語" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">日本語</span><span class="lang-en">Japanese · ja</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · 한국어" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">한국어</span><span class="lang-en">Korean · ko</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · Português" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">Português</span><span class="lang-en">Portuguese · pt-br</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · ไทย" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">ไทย</span><span class="lang-en">Thai · th</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · Tiếng Việt" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">Tiếng Việt</span><span class="lang-en">Vietnamese · vi</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li>
+<li><button type="button" class="lang-row hold" data-mode="info" data-title="ABD-0011 · 简体中文" data-block="HOLD_SOURCE_NO_BODY"><span class="lang-native">简体中文</span><span class="lang-en">Chinese (Simpl.) · zh-cn</span><span class="badge badge-hold">HOLD_SOURCE_NO_BODY</span></button></li></ul>
+  </div>
+</article>
+  </div>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dlgTitle">
+    <div class="dialog-bar">
+      <div>
+        <div class="dialog-title" id="dlgTitle">预览</div>
+        <div class="dialog-note">隔离预览，未发布，未授权索引</div>
+      </div>
+      <button type="button" class="dialog-close" id="dlgClose" aria-label="关闭">×</button>
+    </div>
+    <div class="dialog-body" id="dlgBody"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var overlay = document.getElementById('overlay');
+  var dlgTitle = document.getElementById('dlgTitle');
+  var dlgBody = document.getElementById('dlgBody');
+  var dialog = overlay.querySelector('.dialog');
+  var info = {
+    'PREVIEW_BLOCKED_AUTHORIZATION': {
+      title: '预览未开放（授权阻断）',
+      lines: ['该篇正文已存在，但隔离预览尚未取得必要授权，因此未生成可点击页面，这里不加载空页面。',
+              '阻断项：native-language review 未派发签核；A4 预览 6 项授权未取得；图片 0 可用；价格时效与快照缺口。',
+              '需要 Owner 书面签核目录/仓库、noindex 预览发布、图片与品牌资源口径、预览时效与撤回方式等授权项后，方可生成预览。']
+    },
+    'HOLD_SOURCE_NO_BODY': {
+      title: '正文未开工（事实待补证）',
+      lines: ['该篇四项核心事实尚未解开，12 语正文尚未开工，当前没有可预览页面，这里不加载空页面。',
+              '需要先完成事实补证、解除 HOLD_SOURCE，再进入正文与预览流程。']
+    }
+  };
+  function close() {
+    overlay.classList.remove('open');
+    dlgBody.innerHTML = '';
+    dialog.classList.remove('info');
+  }
+  function openPreview(url, title) {
+    dialog.classList.remove('info');
+    dlgTitle.textContent = title;
+    dlgBody.innerHTML = '<iframe src="' + url + '" loading="lazy" title="' + title + '"></iframe>';
+    overlay.classList.add('open');
+  }
+  function openInfo(block, title) {
+    var d = info[block] || { title:'未开放', lines:['当前无可用页面。'] };
+    dialog.classList.add('info');
+    dlgTitle.textContent = title + ' · ' + d.title;
+    dlgBody.innerHTML = '<p class="info-p">' + d.lines[0] + '</p><ul class="info-ul">' +
+      d.lines.slice(1).map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
+    overlay.classList.add('open');
+  }
+  document.querySelectorAll('.lang-link,.lang-row').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (btn.dataset.mode === 'preview') { openPreview(btn.dataset.url, btn.dataset.title); }
+      else { openInfo(btn.dataset.block, btn.dataset.title); }
+    });
+  });
+  document.getElementById('dlgClose').addEventListener('click', close);
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
+</body>
+</html>
