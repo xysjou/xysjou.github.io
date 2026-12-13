@@ -15,4 +15,4 @@ Derived preview files (Lanczos resize from the verified original, JPEG quality 8
 - `haval-h6-iii-facelift-001-1600.jpg` — 1,600 × 1,200
 - `haval-h6-iii-facelift-001-960.jpg` — 960 × 720
 
-Scope: isolated preview only. Not a formal package, not production, not indexed.
+Scope: isolated preview only. Not a formal package, not a public release, not indexed.
